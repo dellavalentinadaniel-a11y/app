@@ -1,0 +1,6 @@
+{
+  "name": "Smart Tasks",
+  "description": "An AI-powered daily task manager with calendar sync, custom reminders, and Gemini integration to create and manage tasks naturally.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
